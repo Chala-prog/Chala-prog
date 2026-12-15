@@ -17,4 +17,4 @@ Python (pandas, NumPy, SciPy, Matplotlib) · SQL (JOINs, window functions, CTEs,
 
 ## Portfolio and contact
 A standalone portfolio website is not live yet; these public project repositories are my current portfolio.
-[GitHub project hub](https://github.com/Chala-prog?tab=repositories) ? [LinkedIn](https://www.linkedin.com/in/chala-wakshuma-a3b681184) ? [Career pack](https://github.com/Chala-prog/plp-da-career-pack)
+[GitHub project hub](https://github.com/Chala-prog?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/chala-wakshuma-a3b681184) · [Career pack](https://github.com/Chala-prog/plp-da-career-pack)
